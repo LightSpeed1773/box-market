@@ -1,0 +1,1328 @@
+[
+  {
+    "model": "users.province",
+    "pk": 1,
+    "fields": {
+      "name": "Kabul"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 2,
+    "fields": {
+      "name": "Herat"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 3,
+    "fields": {
+      "name": "Balkh"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 4,
+    "fields": {
+      "name": "Nangarhar"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 5,
+    "fields": {
+      "name": "Kandahar"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 6,
+    "fields": {
+      "name": "Ghazni"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 7,
+    "fields": {
+      "name": "Bamyan"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 8,
+    "fields": {
+      "name": "Baghlan"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 9,
+    "fields": {
+      "name": "Kunduz"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 10,
+    "fields": {
+      "name": "Takhar"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 11,
+    "fields": {
+      "name": "Badakhshan"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 12,
+    "fields": {
+      "name": "Parwan"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 13,
+    "fields": {
+      "name": "Kapisa"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 14,
+    "fields": {
+      "name": "Panjshir"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 15,
+    "fields": {
+      "name": "Logar"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 16,
+    "fields": {
+      "name": "Paktia"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 17,
+    "fields": {
+      "name": "Paktika"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 18,
+    "fields": {
+      "name": "Khost"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 19,
+    "fields": {
+      "name": "Nuristan"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 20,
+    "fields": {
+      "name": "Kunar"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 21,
+    "fields": {
+      "name": "Laghman"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 22,
+    "fields": {
+      "name": "Samangan"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 23,
+    "fields": {
+      "name": "Sar-e Pol"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 24,
+    "fields": {
+      "name": "Jowzjan"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 25,
+    "fields": {
+      "name": "Faryab"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 26,
+    "fields": {
+      "name": "Badghis"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 27,
+    "fields": {
+      "name": "Ghor"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 28,
+    "fields": {
+      "name": "Daykundi"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 29,
+    "fields": {
+      "name": "Urozgan"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 30,
+    "fields": {
+      "name": "Zabul"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 31,
+    "fields": {
+      "name": "Helmand"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 32,
+    "fields": {
+      "name": "Nimroz"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 33,
+    "fields": {
+      "name": "Farah"
+    }
+  },
+  {
+    "model": "users.province",
+    "pk": 34,
+    "fields": {
+      "name": "Wardak"
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 1,
+    "fields": {
+      "name": "Kabul City",
+      "province": 1
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 2,
+    "fields": {
+      "name": "Paghman",
+      "province": 1
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 3,
+    "fields": {
+      "name": "Bagrami",
+      "province": 1
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 4,
+    "fields": {
+      "name": "Khak-e Jabbar",
+      "province": 1
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 5,
+    "fields": {
+      "name": "Herat City",
+      "province": 2
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 6,
+    "fields": {
+      "name": "Gužara",
+      "province": 2
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 7,
+    "fields": {
+      "name": "Injil",
+      "province": 2
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 8,
+    "fields": {
+      "name": "Karukh",
+      "province": 2
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 9,
+    "fields": {
+      "name": "Mazar-i-Sharif",
+      "province": 3
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 10,
+    "fields": {
+      "name": "Balkh",
+      "province": 3
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 11,
+    "fields": {
+      "name": "Dehdadi",
+      "province": 3
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 12,
+    "fields": {
+      "name": "Nahr-e Shahi",
+      "province": 3
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 13,
+    "fields": {
+      "name": "Jalalabad",
+      "province": 4
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 14,
+    "fields": {
+      "name": "Behsud",
+      "province": 4
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 15,
+    "fields": {
+      "name": "Kama",
+      "province": 4
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 16,
+    "fields": {
+      "name": "Surkh Rod",
+      "province": 4
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 17,
+    "fields": {
+      "name": "Kandahar City",
+      "province": 5
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 18,
+    "fields": {
+      "name": "Daman",
+      "province": 5
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 19,
+    "fields": {
+      "name": "Spin Boldak",
+      "province": 5
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 20,
+    "fields": {
+      "name": "Arghandab",
+      "province": 5
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 21,
+    "fields": {
+      "name": "Ghazni City",
+      "province": 6
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 22,
+    "fields": {
+      "name": "Andar",
+      "province": 6
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 23,
+    "fields": {
+      "name": "Jaghori",
+      "province": 6
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 24,
+    "fields": {
+      "name": "Muqur",
+      "province": 6
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 25,
+    "fields": {
+      "name": "Bamyan City",
+      "province": 7
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 26,
+    "fields": {
+      "name": "Shibar",
+      "province": 7
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 27,
+    "fields": {
+      "name": "Yakawlang",
+      "province": 7
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 28,
+    "fields": {
+      "name": "Panjab",
+      "province": 7
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 29,
+    "fields": {
+      "name": "Puli Khumri",
+      "province": 8
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 30,
+    "fields": {
+      "name": "Baghlan City",
+      "province": 8
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 31,
+    "fields": {
+      "name": "Dahana-i-Ghori",
+      "province": 8
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 32,
+    "fields": {
+      "name": "Andarab",
+      "province": 8
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 33,
+    "fields": {
+      "name": "Kunduz City",
+      "province": 9
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 34,
+    "fields": {
+      "name": "Khanabad",
+      "province": 9
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 35,
+    "fields": {
+      "name": "Aliabad",
+      "province": 9
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 36,
+    "fields": {
+      "name": "Imam Sahib",
+      "province": 9
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 37,
+    "fields": {
+      "name": "Taloqan",
+      "province": 10
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 38,
+    "fields": {
+      "name": "Farkhar",
+      "province": 10
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 39,
+    "fields": {
+      "name": "Warsaj",
+      "province": 10
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 40,
+    "fields": {
+      "name": "Ishkamesh",
+      "province": 10
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 41,
+    "fields": {
+      "name": "Faizabad",
+      "province": 11
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 42,
+    "fields": {
+      "name": "Baharak",
+      "province": 11
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 43,
+    "fields": {
+      "name": "Jurm",
+      "province": 11
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 44,
+    "fields": {
+      "name": "Kishim",
+      "province": 11
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 45,
+    "fields": {
+      "name": "Charikar",
+      "province": 12
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 46,
+    "fields": {
+      "name": "Jabal Saraj",
+      "province": 12
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 47,
+    "fields": {
+      "name": "Bagram",
+      "province": 12
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 48,
+    "fields": {
+      "name": "Salang",
+      "province": 12
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 49,
+    "fields": {
+      "name": "Mahmud-i-Raqi",
+      "province": 13
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 50,
+    "fields": {
+      "name": "Tagab",
+      "province": 13
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 51,
+    "fields": {
+      "name": "Hesa Awal Kohistan",
+      "province": 13
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 52,
+    "fields": {
+      "name": "Nijrab",
+      "province": 13
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 53,
+    "fields": {
+      "name": "Bazarak",
+      "province": 14
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 54,
+    "fields": {
+      "name": "Rokha",
+      "province": 14
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 55,
+    "fields": {
+      "name": "Dara",
+      "province": 14
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 56,
+    "fields": {
+      "name": "Pul-e Hisar",
+      "province": 14
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 57,
+    "fields": {
+      "name": "Puli Alam",
+      "province": 15
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 58,
+    "fields": {
+      "name": "Baraki Barak",
+      "province": 15
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 59,
+    "fields": {
+      "name": "Kharwar",
+      "province": 15
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 60,
+    "fields": {
+      "name": "Azra",
+      "province": 15
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 61,
+    "fields": {
+      "name": "Gardez",
+      "province": 16
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 62,
+    "fields": {
+      "name": "Zurmat",
+      "province": 16
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 63,
+    "fields": {
+      "name": "Ahmadabad",
+      "province": 16
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 64,
+    "fields": {
+      "name": "Sayed Karam",
+      "province": 16
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 65,
+    "fields": {
+      "name": "Sharan",
+      "province": 17
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 66,
+    "fields": {
+      "name": "Zarghun Shahr",
+      "province": 17
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 67,
+    "fields": {
+      "name": "Urgun",
+      "province": 17
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 68,
+    "fields": {
+      "name": "Yahyakhel",
+      "province": 17
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 69,
+    "fields": {
+      "name": "Khost City",
+      "province": 18
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 70,
+    "fields": {
+      "name": "Sabari",
+      "province": 18
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 71,
+    "fields": {
+      "name": "Tani",
+      "province": 18
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 72,
+    "fields": {
+      "name": "Mandozai",
+      "province": 18
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 73,
+    "fields": {
+      "name": "Parun",
+      "province": 19
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 74,
+    "fields": {
+      "name": "Nurgram",
+      "province": 19
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 75,
+    "fields": {
+      "name": "Wama",
+      "province": 19
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 76,
+    "fields": {
+      "name": "Mandol",
+      "province": 19
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 77,
+    "fields": {
+      "name": "Asadabad",
+      "province": 20
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 78,
+    "fields": {
+      "name": "Chapa Dara",
+      "province": 20
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 79,
+    "fields": {
+      "name": "Sarkani",
+      "province": 20
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 80,
+    "fields": {
+      "name": "Marawara",
+      "province": 20
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 81,
+    "fields": {
+      "name": "Mihtarlam",
+      "province": 21
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 82,
+    "fields": {
+      "name": "Qarghayi",
+      "province": 21
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 83,
+    "fields": {
+      "name": "Alingar",
+      "province": 21
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 84,
+    "fields": {
+      "name": "Dawlat Shah",
+      "province": 21
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 85,
+    "fields": {
+      "name": "Aybak",
+      "province": 22
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 86,
+    "fields": {
+      "name": "Hazrat Sultan",
+      "province": 22
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 87,
+    "fields": {
+      "name": "Khuram wa Sarbagh",
+      "province": 22
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 88,
+    "fields": {
+      "name": "Ruyi Du Ab",
+      "province": 22
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 89,
+    "fields": {
+      "name": "Sar-e Pol City",
+      "province": 23
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 90,
+    "fields": {
+      "name": "Kohistanat",
+      "province": 23
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 91,
+    "fields": {
+      "name": "Sozma Qala",
+      "province": 23
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 92,
+    "fields": {
+      "name": "Sayyad",
+      "province": 23
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 93,
+    "fields": {
+      "name": "Sheberghan",
+      "province": 24
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 94,
+    "fields": {
+      "name": "Aqcha",
+      "province": 24
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 95,
+    "fields": {
+      "name": "Khwaja du Koh",
+      "province": 24
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 96,
+    "fields": {
+      "name": "Mardyan",
+      "province": 24
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 97,
+    "fields": {
+      "name": "Maymana",
+      "province": 25
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 98,
+    "fields": {
+      "name": "Andkhoy",
+      "province": 25
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 99,
+    "fields": {
+      "name": "Dawlatabad",
+      "province": 25
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 100,
+    "fields": {
+      "name": "Qaisar",
+      "province": 25
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 101,
+    "fields": {
+      "name": "Qala-i-Naw",
+      "province": 26
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 102,
+    "fields": {
+      "name": "Jawand",
+      "province": 26
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 103,
+    "fields": {
+      "name": "Muqur",
+      "province": 26
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 104,
+    "fields": {
+      "name": "Bala Murghab",
+      "province": 26
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 105,
+    "fields": {
+      "name": "Chaghcharan",
+      "province": 27
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 106,
+    "fields": {
+      "name": "Taywara",
+      "province": 27
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 107,
+    "fields": {
+      "name": "Shahrak",
+      "province": 27
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 108,
+    "fields": {
+      "name": "Lal wa Sarjangal",
+      "province": 27
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 109,
+    "fields": {
+      "name": "Nili",
+      "province": 28
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 110,
+    "fields": {
+      "name": "Khadir",
+      "province": 28
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 111,
+    "fields": {
+      "name": "Gizab",
+      "province": 28
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 112,
+    "fields": {
+      "name": "Ishtarlay",
+      "province": 28
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 113,
+    "fields": {
+      "name": "Tarin Kowt",
+      "province": 29
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 114,
+    "fields": {
+      "name": "Chora",
+      "province": 29
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 115,
+    "fields": {
+      "name": "Khas Urozgan",
+      "province": 29
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 116,
+    "fields": {
+      "name": "Deh Rawud",
+      "province": 29
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 117,
+    "fields": {
+      "name": "Qalat",
+      "province": 30
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 118,
+    "fields": {
+      "name": "Shah Joy",
+      "province": 30
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 119,
+    "fields": {
+      "name": "Shamulzayi",
+      "province": 30
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 120,
+    "fields": {
+      "name": "Mizan",
+      "province": 30
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 121,
+    "fields": {
+      "name": "Lashkar Gah",
+      "province": 31
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 122,
+    "fields": {
+      "name": "Gereshk",
+      "province": 31
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 123,
+    "fields": {
+      "name": "Sangin",
+      "province": 31
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 124,
+    "fields": {
+      "name": "Musa Qala",
+      "province": 31
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 125,
+    "fields": {
+      "name": "Zaranj",
+      "province": 32
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 126,
+    "fields": {
+      "name": "Kang",
+      "province": 32
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 127,
+    "fields": {
+      "name": "Chakhansur",
+      "province": 32
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 128,
+    "fields": {
+      "name": "Khash Rod",
+      "province": 32
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 129,
+    "fields": {
+      "name": "Farah City",
+      "province": 33
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 130,
+    "fields": {
+      "name": "Bakwa",
+      "province": 33
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 131,
+    "fields": {
+      "name": "Lash wa Juwayn",
+      "province": 33
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 132,
+    "fields": {
+      "name": "Shib Koh",
+      "province": 33
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 133,
+    "fields": {
+      "name": "Maidan Shahr",
+      "province": 34
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 134,
+    "fields": {
+      "name": "Saydabad",
+      "province": 34
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 135,
+    "fields": {
+      "name": "Jalrez",
+      "province": 34
+    }
+  },
+  {
+    "model": "users.city",
+    "pk": 136,
+    "fields": {
+      "name": "Hesa Awal Behsood",
+      "province": 34
+    }
+  }
+]
